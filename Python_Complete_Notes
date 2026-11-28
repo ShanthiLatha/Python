@@ -1,0 +1,1580 @@
+# PYTHON PROGRAMMING – COMPLETE NOTES
+
+## 1. Introduction to Programming
+
+**Programming:** Programming is a set of instructions given to a computer to perform a specific task.
+
+### Three Levels of Programming Languages
+
+1. **Low-Level Language (Binary Language):** Uses 0s and 1s. It is directly understood by computers.
+2. **Middle-Level Language (Assembly Language):** Uses symbolic instructions such as ADD, SUB and MOV.
+3. **High-Level Language:** Uses human-readable instructions and is easy to understand. Examples: Python, Java, C++.
+
+## 2. Introduction to Python
+
+Python is a high-level, interpreted, general-purpose, object-oriented programming language. It uses simple and readable syntax.
+
+**Developer:** Guido van Rossum.
+
+### History of Python
+
+- Python was first released in 1991.
+- Python 1.0 – 1994.
+- Python 2.0 – 2000.
+- Python 3.0 – 2008.
+
+### Features of Python
+
+1. **Easy to Learn:** Python has simple and readable syntax.
+2. **Open Source:** It is free to download and use.
+3. **Platform Independent:** Python programs can run on Windows, Linux and macOS.
+4. **Large Library Support:** Provides many built-in modules and libraries.
+5. **Interpreted Language:** Python code is executed through an interpreter.
+6. **Object-Oriented:** Supports classes and objects.
+7. **Community Support:** Has a large developer community.
+
+### Applications of Python
+
+1. Web Applications
+2. Desktop Applications
+3. Mobile Applications
+4. Gaming Applications
+5. Data Analytics and Data Science
+6. Artificial Intelligence (AI)
+7. Machine Learning
+8. Automation
+9. Internet of Things (IoT)
+10. Graphics and Image Processing
+11. Data Security
+
+### Advantages of Python
+
+- Easy to learn and understand.
+- Free and open source.
+- Platform independent.
+- Requires fewer lines of code.
+- Supports multiple programming approaches.
+- Provides a large number of libraries.
+- Useful in multiple domains.
+
+### Disadvantages of Python
+
+- Slower execution compared to languages like C and C++ in many applications.
+- Uses more memory in some applications.
+- Not the first choice for high-performance mobile applications.
+- Dynamic typing can cause errors at runtime.
+- Not ideal for every real-time or hardware-level application.
+
+## 3. Comments in Python
+
+**Comments:** Comments are statements written inside a program to explain the code or logic. They are ignored during program execution.
+
+### Types of Comments
+
+**1. Single-Line Comment**
+
+Uses the `#` symbol.
+
+```python
+# This is a single-line comment
+print("Hello Python")
+```
+
+**2. Multi-Line Comments**
+
+Python does not have a dedicated multi-line comment symbol. We can use multiple `#` symbols or triple-quoted strings as documentation strings (docstrings).
+
+```python
+# This is
+# a multi-line
+# comment
+```
+
+Docstring example:
+
+```python
+"""
+This is a documentation string.
+It explains the purpose of the program.
+"""
+```
+
+## 4. Keywords in Python
+
+**Keywords:** Keywords are reserved words in Python that have special meanings and perform specific functions.
+
+Examples: `if`, `else`, `elif`, `for`, `while`, `break`, `continue`, `def`, `return`, `True`, `False`, `None`, `class`, `try`, `except`.
+
+### How to Display All Keywords
+
+```python
+import keyword
+
+print(keyword.kwlist)
+```
+
+**Important:** Keywords cannot be used as identifiers, such as variable names or function names.
+
+## 5. Variables in Python
+
+**Variables:** Variables are identifiers used to store data values in memory.
+
+### Valid Variable Declarations
+
+```python
+a = 3
+A = 23
+num = 32
+num1 = 32
+stu_name = "Shanthi"
+_stu_id_ = 234
+```
+
+### Invalid Variable Declarations
+
+```python
+# emp name = "Shanthi"  # Spaces are not allowed
+# emp@place = "Bengaluru"  # Special characters are not allowed
+# 1num = 22  # Cannot start with a number
+# 2num = 23  # Cannot start with a number
+```
+
+### Rules for Naming Variables
+
+- Variable names must start with a letter or underscore.
+- They cannot start with numbers.
+- Spaces are not allowed.
+- Special characters are not allowed except underscore (_).
+- Variable names are case-sensitive.
+- Python keywords cannot be used as variable names.
+
+Example: `name` and `Name` are different variables.
+
+## 6. Data Types in Python
+
+**Data Types:** Data types tell us what kind of data is stored in a variable.
+
+### A. Single-Value Data Types
+
+1. **int:** Stores integer values.
+
+```python
+a = 10
+```
+
+2. **float:** Stores decimal values.
+
+```python
+b = 10.5
+```
+
+3. **complex:** Stores complex numbers.
+
+```python
+c = 10 + 5j
+```
+
+4. **bool:** Stores True or False values.
+
+```python
+d = True
+```
+
+5. **str:** Stores text or character sequences.
+
+```python
+name = "Shanthi"
+```
+
+### B. Multi-Value Data Types
+
+1. List
+2. Tuple
+3. Set
+4. Dictionary
+
+## 7. Python Operators
+
+**Operators:** Operators are symbols or keywords used to perform operations on operands (values or variables).
+
+Example:
+
+```python
+a = 10
+b = 20
+s = a + b
+```
+
+Here:
+- `+` is an arithmetic operator.
+- `=` is an assignment operator.
+- `a` and `b` are operands.
+
+### Types of Operators
+
+**1. Arithmetic Operators**
+
+Used to perform mathematical operations.
+
+| Operator | Meaning | Example |
+|---|---|---|
+| + | Addition | 10 + 5 = 15 |
+| - | Subtraction | 10 - 5 = 5 |
+| * | Multiplication | 10 * 5 = 50 |
+| / | Division | 10 / 5 = 2.0 |
+| % | Modulus (remainder) | 10 % 3 = 1 |
+| // | Floor Division | 10 // 3 = 3 |
+| ** | Exponentiation | 2 ** 3 = 8 |
+
+**2. Relational or Comparison Operators**
+
+Used to compare two values. They return True or False.
+
+`==`, `!=`, `>`, `<`, `>=`, `<=`
+
+**3. Assignment Operators**
+
+Used to assign or update values.
+
+`=`, `+=`, `-=`, `*=`, `/=`, `%=`, `//=`, `**=`
+
+Example:
+
+```python
+a = 10
+a += 5
+print(a)  # 15
+```
+
+**4. Logical Operators**
+
+Used to combine multiple conditions.
+
+- `and` – Returns True when both conditions are True.
+- `or` – Returns True when at least one condition is True.
+- `not` – Reverses the result.
+
+**5. Membership Operators**
+
+Used to check whether an element is present in a sequence.
+
+- `in`
+- `not in`
+
+Example:
+
+```python
+name = "Python"
+print("P" in name)  # True
+```
+
+**6. Identity Operators**
+
+Used to check whether two variables refer to the same object in memory.
+
+- `is`
+- `is not`
+
+**7. Bitwise Operators**
+
+Used to perform operations on binary representations of integers.
+
+`&`, `|`, `~`, `^`, `>>`, `<<`
+
+## 8. Conditional Statements
+
+**Conditional Statements:** Conditional statements are used to execute different blocks of code depending on whether a condition is True or False.
+
+### Types of Conditional Statements
+
+1. if
+2. if-else
+3. if-elif-else (if-else ladder)
+4. Nested if-else
+
+### A. if Statement
+
+Executes a block of code only when the condition is True.
+
+Syntax:
+
+```python
+if condition:
+    statements
+```
+
+Example:
+
+```python
+age = 20
+
+if age >= 18:
+    print("Eligible to vote")
+```
+
+### B. if-else Statement
+
+Executes one block if the condition is True and another block if it is False.
+
+Syntax:
+
+```python
+if condition:
+    statements
+else:
+    statements
+```
+
+Example:
+
+```python
+num = 10
+
+if num > 0:
+    print("Positive")
+else:
+    print("Negative or Zero")
+```
+
+### C. if-elif-else Statement (If-Else Ladder)
+
+Used when we have multiple conditions to check.
+
+Syntax:
+
+```python
+if condition1:
+    statements
+elif condition2:
+    statements
+elif condition3:
+    statements
+else:
+    default_statements
+```
+
+Example:
+
+```python
+marks = 85
+
+if marks >= 90:
+    print("Grade A")
+elif marks >= 75:
+    print("Grade B")
+elif marks >= 50:
+    print("Grade C")
+else:
+    print("Fail")
+```
+
+### D. Nested if-else
+
+A conditional statement written inside another conditional statement is called nested if-else.
+
+Syntax:
+
+```python
+if condition1:
+    if condition2:
+        statements
+    else:
+        statements
+else:
+    statements
+```
+
+Example:
+
+```python
+age = 22
+citizen = True
+
+if age >= 18:
+    if citizen:
+        print("Eligible to vote")
+    else:
+        print("Citizenship required")
+else:
+    print("Not eligible")
+```
+
+## 9. Loops in Python
+
+**Loop:** A loop is a programming concept used to execute a block of code repeatedly until a condition is no longer satisfied or a sequence is completed.
+
+### Types of Loops
+
+1. for loop
+2. while loop
+3. Nested loops
+
+### A. For Loop
+
+A for loop is used to iterate through a sequence such as a string, list, tuple or range.
+
+**1. For Loop with Sequence**
+
+Syntax:
+
+```python
+for variable in sequence:
+    statements
+```
+
+Example:
+
+```python
+name = "Python"
+
+for i in name:
+    print(i)
+```
+
+**2. For Loop with Range**
+
+The range() function generates a sequence of numbers.
+
+Syntax:
+
+```python
+range(start, stop, step)
+```
+
+- Start: Starting value (default is 0).
+- Stop: Ending boundary (the stop value is excluded).
+- Step: Difference between consecutive values (default is 1).
+
+Example:
+
+```python
+for i in range(1, 6, 1):
+    print(i)
+```
+
+Output:
+
+```text
+1
+2
+3
+4
+5
+```
+
+**Note:** In C and C++, a traditional for loop can be written as `for(i=0; i<=10; i++)`. Python uses `for` with sequences and `range()`.
+
+### B. While Loop
+
+A while loop executes statements repeatedly as long as the condition is True.
+
+Syntax:
+
+```python
+initialization
+
+while condition:
+    statements
+    increment/decrement
+```
+
+Example:
+
+```python
+i = 1
+
+while i <= 5:
+    print(i)
+    i += 1
+```
+
+### C. Nested Loops
+
+A loop written inside another loop is called a nested loop.
+
+Types:
+
+1. For loop inside for loop.
+2. For loop inside while loop.
+3. While loop inside while loop.
+4. While loop inside for loop.
+
+Example: While loop inside while loop.
+
+```python
+i = 1
+
+while i <= 3:
+
+    j = 1
+
+    while j <= 3:
+        print(i, j)
+        j += 1
+
+    i += 1
+```
+
+### Loop Control Statements
+
+**1. break:** Terminates the loop immediately.
+
+```python
+for i in range(1, 6):
+    if i == 3:
+        break
+    print(i)
+```
+
+**2. continue:** Skips the current iteration and moves to the next iteration.
+
+```python
+for i in range(1, 6):
+    if i == 3:
+        continue
+    print(i)
+```
+
+**3. pass:** Does nothing. It is used as a placeholder when a statement is required syntactically.
+
+```python
+for i in range(1, 6):
+    if i == 3:
+        pass
+    print(i)
+```
+
+## 10. Functions in Python
+
+**Function:** A function is a reusable block of code that performs a specific task.
+
+Functions help divide large programs into smaller and manageable parts.
+
+### Why Do We Use Functions?
+
+1. Increases code reusability.
+2. Improves readability.
+3. Makes programs easier to understand.
+4. Helps in debugging and testing.
+5. Improves code organization and modularity.
+
+### Types of Functions
+
+**1. Built-in Functions**
+
+Functions already provided by Python.
+
+Examples:
+
+`print()`, `input()`, `len()`, `sum()`, `max()`, `min()`, `type()`, `range()`.
+
+**2. User-Defined Functions**
+
+Functions created by programmers using the `def` keyword.
+
+Syntax:
+
+```python
+def function_name(parameters):
+    statements
+    return value
+```
+
+**3. Lambda Functions**
+
+Small anonymous functions created using the `lambda` keyword.
+
+### Four Types of User-Defined Functions
+
+**A. Function Without Input and Without Return**
+
+No parameters are passed and no value is returned.
+
+```python
+def add():
+    a = 10
+    b = 20
+    print(a + b)
+
+add()
+```
+
+**B. Function Without Input and With Return**
+
+No parameters are passed, but a value is returned.
+
+```python
+def add():
+    a = 10
+    b = 20
+    return a + b
+
+result = add()
+print(result)
+```
+
+**C. Function With Input and Without Return**
+
+Parameters are passed, but the function does not return a value.
+
+```python
+def add(a, b):
+    print(a + b)
+
+add(10, 20)
+```
+
+Values can also be received from the user:
+
+```python
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+def add(x, y):
+    print(x + y)
+
+add(a, b)
+```
+
+**D. Function With Input and With Return**
+
+Parameters are passed and the function returns a result.
+
+```python
+def add(a, b):
+    return a + b
+
+result = add(10, 20)
+print(result)
+```
+
+### Local Variables
+
+Variables declared inside a function are called local variables. They are normally accessible only inside that function.
+
+Example:
+
+```python
+def student():
+    name = "Shanthi"
+    print(name)
+
+student()
+```
+
+To use a calculated value outside the function, return it and store it in another variable.
+
+### Lambda Function
+
+A lambda function is a small, anonymous (nameless) function in Python.
+
+It is defined using the `lambda` keyword instead of `def`.
+
+Features:
+- Can take any number of arguments.
+- Contains only one expression.
+- Automatically returns the expression result.
+- Does not require an explicit return statement.
+
+Syntax:
+
+```python
+lambda arguments: expression
+```
+
+Example:
+
+```python
+add = lambda a, b: a + b
+
+print(add(10, 20))
+```
+
+**Why Use Lambda?**
+
+- Useful for short and simple operations.
+- Reduces code length.
+- Often used with `map()`, `filter()` and `reduce()`.
+
+**When Not to Use Lambda?**
+
+- When logic is complex.
+- When readability is more important than shorter code.
+- When a function requires multiple statements.
+
+## 11. Data Structures in Python
+
+**Data Structures:** Data structures are ways of organizing and storing data so that it can be accessed and modified efficiently.
+
+### Types of Data Structures
+
+1. Built-in Data Structures.
+2. User-Defined Data Structures (DSA).
+
+Python provides built-in data structures and also allows programmers to implement their own data structures.
+
+### Built-in Data Structures
+
+1. List
+2. Tuple
+3. Set
+4. Dictionary
+
+### A. List
+
+A list is a collection that can store multiple values of different data types in a single variable.
+
+**Representation:** `[]` or `list()`
+
+Example:
+
+```python
+a = [10, 20, 30, "Python", 10.5]
+print(a)
+```
+
+#### Properties of List
+
+1. Heterogeneous: Supports different data types.
+2. Ordered: Maintains insertion order.
+3. Allows duplicates.
+4. Mutable: Elements can be modified.
+5. Supports indexing and slicing.
+
+#### List Operations
+
+```python
+a = [10, 20, 30, 40]
+
+# Accessing elements
+print(a[0])
+
+# Adding elements
+a.append(50)
+a.insert(1, 15)
+
+# Removing elements
+a.remove(30)
+a.pop()
+
+# Updating elements
+a[0] = 100
+
+# Slicing
+print(a[0:3])
+```
+
+### B. Tuple
+
+A tuple is a collection used to store multiple values in a single variable.
+
+**Representation:** `()` or `tuple()`
+
+Example:
+
+```python
+a = (10, 20, 30, "Python", 10)
+print(a)
+```
+
+#### Properties of Tuple
+
+1. Heterogeneous in nature.
+2. Ordered collection.
+3. Allows duplicate values.
+4. Immutable: Cannot be modified after creation.
+5. Supports indexing and slicing.
+
+Example:
+
+```python
+a = (10, 20, 30, 40)
+
+print(a[0])
+print(a[1:3])
+```
+
+### C. Set
+
+A set is an unordered collection of unique elements.
+
+**Representation:** `{}` or `set()`.
+
+Example:
+
+```python
+a = {10, 20, 30, 40, 10}
+print(a)
+```
+
+Output: `{10, 20, 30, 40}` (order may vary).
+
+#### Properties of Set
+
+1. Heterogeneous in nature.
+2. Does not allow duplicate values.
+3. Unordered collection.
+4. Mutable: Elements can be added or removed.
+5. Does not support indexing or slicing.
+6. Elements must be hashable (immutable types such as integers and strings).
+
+#### Set Operations
+
+```python
+a = {10, 20, 30}
+
+# Adding an element
+a.add(40)
+
+# Removing an element
+a.remove(20)
+
+# Union
+x = {1, 2, 3}
+y = {3, 4, 5}
+
+print(x | y)
+
+# Intersection
+print(x & y)
+
+# Difference
+print(x - y)
+```
+
+### D. Dictionary
+
+A dictionary is a collection of key-value pairs. Each key is used to access its corresponding value.
+
+**Representation:** `{key: value}` or `dict()`.
+
+Example:
+
+```python
+student = {
+    "id": 101,
+    "name": "Shanthi",
+    "course": "Python",
+    "marks": 90
+}
+
+print(student)
+```
+
+#### Properties of Dictionary
+
+1. Heterogeneous in nature.
+2. Stores data in key-value pairs.
+3. Keys must be unique.
+4. Values can be duplicated.
+5. Ordered: Maintains insertion order.
+6. Mutable: Values can be added, updated or removed.
+7. Keys must be hashable.
+
+#### Dictionary Operations
+
+```python
+student = {
+    "id": 101,
+    "name": "Shanthi",
+    "course": "Python"
+}
+
+# Accessing a value
+print(student["name"])
+
+# Adding a new key-value pair
+student["age"] = 21
+
+# Updating a value
+student["name"] = "Shanthi Latha"
+
+# Removing a key-value pair
+student.pop("course")
+
+# Displaying all keys
+print(student.keys())
+
+# Displaying all values
+print(student.values())
+
+# Displaying key-value pairs
+print(student.items())
+```
+
+## 12. Difference Between List, Tuple, Set and Dictionary
+
+| Property | List | Tuple | Set | Dictionary |
+|---|---|---|---|---|
+| Representation | [] | () | {} | {key:value} |
+| Ordered | Yes | Yes | No | Yes |
+| Mutable | Yes | No | Yes | Yes |
+| Duplicates | Allowed | Allowed | Not allowed | Keys not allowed; values allowed |
+| Indexing | Yes | Yes | No | Access using keys |
+| Data storage | Elements | Elements | Unique elements | Key-value pairs |
+
+**Important:** An empty dictionary is represented by `{}`, whereas an empty set is created using `set()`.
+
+## 13. Slicing in Python
+
+Slicing is used to extract a portion of a sequence such as a string, list or tuple.
+
+Syntax:
+
+```python
+sequence[start:stop:step]
+```
+
+- Start: Starting index (default 0).
+- Stop: Ending index (excluded).
+- Step: Number of positions to move (default 1).
+
+Example:
+
+```python
+a = [10, 20, 30, 40, 50, 60]
+
+print(a[0:3])
+print(a[1:5])
+print(a[:4])
+print(a[2:])
+print(a[::-1])
+```
+
+Output:
+
+```text
+[10, 20, 30]
+[20, 30, 40, 50]
+[10, 20, 30, 40]
+[30, 40, 50, 60]
+[60, 50, 40, 30, 20, 10]
+```
+## 14. Dictionary in Python (Detailed)
+
+A dictionary is a built-in data structure used to store data in the form of key-value pairs.
+
+**Representation:** `{key: value}` or `dict()`.
+
+Example:
+
+```python
+student = {
+    "id": 101,
+    "name": "Shanthi",
+    "course": "Python",
+    "marks": 90
+}
+
+print(student)
+```
+
+### Properties of Dictionary
+
+1. It is heterogeneous in nature.
+2. It stores data in key-value pairs.
+3. Keys cannot be duplicated.
+4. Values can be duplicated.
+5. It is ordered (maintains insertion order).
+6. It is mutable.
+7. Keys must be immutable/hashable types.
+
+### Dictionary Operations
+
+**1. Creating a Dictionary**
+
+```python
+student = {
+    "id": 101,
+    "name": "Shanthi",
+    "age": 21
+}
+```
+
+**2. Accessing Dictionary Elements**
+
+We can access values using their keys.
+
+```python
+print(student["name"])
+print(student.get("age"))
+```
+
+**3. Adding Elements**
+
+We can add new key-value pairs.
+
+```python
+student["course"] = "Python"
+student["city"] = "Bengaluru"
+
+print(student)
+```
+
+**4. Updating Elements**
+
+We can update the value of an existing key.
+
+```python
+student["name"] = "Shanthi Latha"
+
+print(student)
+```
+
+**5. Removing Elements**
+
+- `pop()` – Removes the specified key.
+- `popitem()` – Removes the last inserted key-value pair.
+- `clear()` – Removes all elements.
+- `del` – Deletes a specified key or the entire dictionary.
+
+```python
+student.pop("age")
+student.popitem()
+```
+
+**6. Dictionary Methods**
+
+| Method | Usage |
+|---|---|
+| keys() | Returns all keys |
+| values() | Returns all values |
+| items() | Returns key-value pairs |
+| get() | Returns the value of a key |
+| update() | Updates dictionary elements |
+| pop() | Removes a specified key |
+| popitem() | Removes the last inserted pair |
+| clear() | Removes all elements |
+| copy() | Creates a shallow copy |
+| setdefault() | Returns a key's value or inserts a default value |
+| fromkeys() | Creates a dictionary using given keys |
+
+Example:
+
+```python
+student = {
+    "id": 101,
+    "name": "Shanthi",
+    "marks": 90
+}
+
+print(student.keys())
+print(student.values())
+print(student.items())
+print(student.get("name"))
+
+student.update({"marks": 95})
+print(student)
+```
+
+**7. Iterating Through a Dictionary**
+
+```python
+student = {
+    "id": 101,
+    "name": "Shanthi",
+    "marks": 90
+}
+
+# Printing keys
+for i in student:
+    print(i)
+
+# Printing values
+for i in student.values():
+    print(i)
+
+# Printing keys and values
+for k, v in student.items():
+    print(k, v)
+```
+
+**8. Nested Dictionary**
+
+A dictionary inside another dictionary is called a nested dictionary.
+
+```python
+students = {
+    101: {
+        "name": "Shanthi",
+        "marks": 90
+    },
+    102: {
+        "name": "Ram",
+        "marks": 85
+    }
+}
+
+print(students[101]["name"])
+print(students[102]["marks"])
+```
+
+---
+
+## 15. File Handling in Python
+
+**File Handling:** File handling is the process of creating, reading, writing, appending and deleting files using Python.
+
+It helps us store data permanently so that we can access it even after the program execution is completed.
+
+### Why Do We Use File Handling?
+
+1. To store data permanently.
+2. To read information from files.
+3. To update existing file content.
+4. To create new files.
+5. To manage text and other files.
+
+### Types of Files
+
+**1. Text Files**
+
+Used to store data in readable text format.
+
+Examples: `.txt`, `.csv`
+
+**2. Binary Files**
+
+Used to store data in binary format.
+
+Examples: `.jpg`, `.png`, `.pdf`, `.mp3`
+
+### Opening a File
+
+Python provides the `open()` function to open a file.
+
+Syntax:
+
+```python
+file = open("filename", "mode")
+```
+
+Example:
+
+```python
+f = open("demo.txt", "r")
+```
+
+### File Opening Modes
+
+| Mode | Description |
+|---|---|
+| r | Read an existing file |
+| w | Write to a file; creates or overwrites it |
+| a | Append data at the end of a file |
+| x | Create a new file; gives an error if it exists |
+| r+ | Read and write an existing file |
+| w+ | Write and read; overwrites existing content |
+| a+ | Append and read |
+| rb | Read a binary file |
+| wb | Write a binary file |
+
+### 1. Creating a File
+
+We can create a file using `open()` with write mode or exclusive creation mode.
+
+```python
+f = open("demo.txt", "w")
+f.close()
+```
+
+### 2. Writing into a File
+
+The `write()` method is used to write data into a file.
+
+```python
+f = open("demo.txt", "w")
+
+f.write("Welcome to Python Programming")
+
+f.close()
+```
+
+**Note:** Write mode overwrites the existing file content.
+
+### 3. Reading a File
+
+The `read()` method is used to read the content of a file.
+
+```python
+f = open("demo.txt", "r")
+
+data = f.read()
+
+print(data)
+
+f.close()
+```
+
+### 4. Reading One Line
+
+The `readline()` method reads one line at a time.
+
+```python
+f = open("demo.txt", "r")
+
+data = f.readline()
+
+print(data)
+
+f.close()
+```
+
+### 5. Reading All Lines
+
+The `readlines()` method returns all lines as a list.
+
+```python
+f = open("demo.txt", "r")
+
+data = f.readlines()
+
+print(data)
+
+f.close()
+```
+
+### 6. Appending Data
+
+The `a` mode adds new content at the end of an existing file without deleting the previous content.
+
+```python
+f = open("demo.txt", "a")
+
+f.write("\nLearning File Handling")
+
+f.close()
+```
+
+### 7. Using with Statement
+
+The `with` statement automatically closes a file after the operation is completed, even if an exception occurs.
+
+```python
+with open("demo.txt", "r") as f:
+    data = f.read()
+    print(data)
+```
+
+This is the recommended way to handle files in Python.
+
+### 8. File Methods
+
+| Method | Description |
+|---|---|
+| read() | Reads the entire file or specified number of characters |
+| readline() | Reads one line |
+| readlines() | Reads all lines into a list |
+| write() | Writes data into a file |
+| writelines() | Writes multiple strings into a file |
+| close() | Closes the file |
+| tell() | Returns the current file position |
+| seek() | Changes the file position |
+| flush() | Flushes buffered data to the file |
+
+### 9. File Position Methods
+
+**tell():** Returns the current position of the file pointer.
+
+```python
+with open("demo.txt", "r") as f:
+    print(f.tell())
+```
+
+**seek():** Moves the file pointer to a specified position.
+
+```python
+with open("demo.txt", "r") as f:
+    f.seek(5)
+    print(f.read())
+```
+
+### 10. Deleting a File
+
+We can delete a file using the `os` module.
+
+```python
+import os
+
+if os.path.exists("demo.txt"):
+    os.remove("demo.txt")
+    print("File deleted successfully")
+else:
+    print("File does not exist")
+```
+
+---
+
+## 16. Errors and Exceptions in Python
+
+**Error:** An error is a problem in a program that causes the program to behave incorrectly or prevents it from executing successfully.
+
+### Types of Errors in Python
+
+1. Syntax Errors
+2. Runtime Errors
+3. Logical Errors
+
+### 1. Syntax Errors
+
+Syntax errors occur when we do not follow Python's programming rules.
+
+Example:
+
+```python
+if 10 > 5
+    print("True")
+```
+
+Here, the colon `:` is missing after the condition.
+
+Correct code:
+
+```python
+if 10 > 5:
+    print("True")
+```
+
+### 2. Runtime Errors
+
+Runtime errors occur while a program is executing.
+
+Examples:
+
+**ZeroDivisionError**
+
+Occurs when we divide a number by zero.
+
+```python
+a = 10
+b = 0
+
+print(a / b)
+```
+
+**NameError**
+
+Occurs when we use a variable that has not been defined.
+
+```python
+print(age)
+```
+
+**TypeError**
+
+Occurs when an operation is performed on incompatible data types.
+
+```python
+a = 10
+b = "Python"
+
+print(a + b)
+```
+
+**IndexError**
+
+Occurs when we try to access an index that does not exist.
+
+```python
+a = [10, 20, 30]
+
+print(a[5])
+```
+
+**KeyError**
+
+Occurs when we try to access a dictionary key that does not exist.
+
+```python
+student = {"name": "Shanthi"}
+
+print(student["age"])
+```
+
+**ValueError**
+
+Occurs when a function receives a value of the correct type but an inappropriate value.
+
+```python
+a = int("Python")
+```
+
+**FileNotFoundError**
+
+Occurs when we try to open a file that does not exist.
+
+```python
+f = open("unknown.txt", "r")
+```
+
+### 3. Logical Errors
+
+Logical errors occur when the program executes without any error but produces an incorrect result because of incorrect logic.
+
+Example:
+
+```python
+a = 10
+b = 20
+
+result = a - b
+
+print(result)
+```
+
+If our intention is addition, the logic is incorrect because we used subtraction instead of addition.
+
+### Exception Handling
+
+**Exception:** An exception is an event that occurs during program execution and interrupts the normal flow of the program.
+
+**Exception Handling:** Exception handling is the process of handling runtime exceptions so that the program can continue or terminate gracefully instead of crashing unexpectedly.
+
+### Keywords Used in Exception Handling
+
+1. try
+2. except
+3. else
+4. finally
+5. raise
+
+### 1. try Block
+
+The `try` block contains the code that may generate an exception.
+
+### 2. except Block
+
+The `except` block handles the exception if it occurs.
+
+Example:
+
+```python
+try:
+    a = 10
+    b = 0
+    print(a / b)
+
+except:
+    print("An error occurred")
+```
+
+Output:
+
+```text
+An error occurred
+```
+
+### 3. Handling Specific Exceptions
+
+We can handle different exceptions separately.
+
+```python
+try:
+    a = int(input("Enter first number: "))
+    b = int(input("Enter second number: "))
+
+    print(a / b)
+
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+
+except ValueError:
+    print("Please enter numbers only")
+```
+
+### 4. else Block
+
+The `else` block executes only when no exception occurs in the try block.
+
+```python
+try:
+    a = 10
+    b = 5
+    print(a / b)
+
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+
+else:
+    print("Program executed successfully")
+```
+
+### 5. finally Block
+
+The `finally` block executes whether an exception occurs or not.
+
+```python
+try:
+    a = 10
+    b = 2
+    print(a / b)
+
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+
+finally:
+    print("Execution completed")
+```
+
+### 6. raise Keyword
+
+The `raise` keyword is used to manually generate an exception when a particular condition is not satisfied.
+
+Example:
+
+```python
+age = 15
+
+if age < 18:
+    raise ValueError("Age must be 18 or above")
+
+print("Eligible")
+```
+
+### 7. User-Defined Exceptions
+
+We can create our own exception classes by inheriting from the built-in `Exception` class.
+
+Example:
+
+```python
+class AgeError(Exception):
+    pass
+
+age = 15
+
+try:
+    if age < 18:
+        raise AgeError("Age must be 18 or above")
+
+except AgeError as e:
+    print(e)
+```
+
+### General Syntax of Exception Handling
+
+```python
+try:
+    # Code that may cause an exception
+
+except ExceptionType:
+    # Handles the exception
+
+else:
+    # Executes if no exception occurs
+
+finally:
+    # Executes in all cases
+```
+
+### Difference Between Errors and Exceptions
+
+| Errors | Exceptions |
+|---|---|
+| Indicate problems in a program | Events that interrupt normal execution |
+| May be caused by incorrect syntax or logic | Commonly occur during program execution |
+| Syntax errors cannot be handled by normal try-except blocks | Many runtime exceptions can be handled using try-except |
+| Example: SyntaxError | Example: ZeroDivisionError |
+
+---
+
